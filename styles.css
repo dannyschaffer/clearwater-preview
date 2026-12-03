@@ -1,4 +1,10 @@
 
+.joburg{background:var(--sky)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+@media(max-width:860px){.two-col{grid-template-columns:1fr;gap:24px}}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 :root{--navy:#0a2342;--navy-2:#123a66;--blue:#1673d1;--blue-d:#0f5bab;--aqua:#22b8e8;--sky:#eaf4fd;--sky-2:#d7eafb;--ink:#0d1b2a;--muted:#55657a;--line:#dbe5f0;--paper:#fff;--wa:#25d366;--r:16px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
