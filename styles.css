@@ -1,4 +1,12 @@
 
+.table-wrap{overflow-x:auto;border:1.5px solid var(--line);border-radius:var(--r)}
+.ptable{width:100%;border-collapse:collapse;font-size:15.5px;min-width:620px}
+.ptable th,.ptable td{text-align:left;padding:16px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+.ptable thead th{background:var(--sky);font:600 13px/1.2 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+.ptable tbody th a{color:var(--navy);font-weight:600}
+.ptable tbody th a:hover{color:var(--blue)}
+.ptable .amt-cell{font:700 17px/1.3 Sora,sans-serif;color:var(--blue);white-space:nowrap}
+.ptable tr:last-child th,.ptable tr:last-child td{border-bottom:0}
 .joburg{background:var(--sky)}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
 @media(max-width:860px){.two-col{grid-template-columns:1fr;gap:24px}}
